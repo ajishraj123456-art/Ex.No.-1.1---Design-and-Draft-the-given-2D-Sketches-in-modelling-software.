@@ -1,9 +1,14 @@
 Ex. 1.1 – Design and Draft the Given 2D 
+
 Sketches in Modelling Software 
+ 
  AIM 
+ 
 To design and draft the given 2D sketches using modelling software by applying basic 
-drawing commands and tools accurately. 
+drawing commands and tools accurately.
+
  REQUIREMENTS 
+ 
 1. Computer or laptop. 
 2. Modelling software (Autodesk Fusion 360). 
 3. Given 2D sketch drawing. 
@@ -11,6 +16,7 @@ drawing commands and tools accurately.
    <img width="1109" height="552" alt="Screenshot 2026-11-29 222749" src="https://github.com/user-attachments/assets/8f43c24a-b293-4e9b-8e5f-69aaef4c0881" />
 
  PROCEDURE 
+ 
 Step 1: Starting the Software 
 1. Switch on the computer and open Autodesk Fusion 360 modelling software. 
 2. Wait until the software is completely loaded. 
@@ -73,13 +79,16 @@ Step 8: Saving the Final Design
 3. Save the design in the required project location. 
 4. Take a screenshot of the completed 2D sketch for record submission.
 5. Close the software after ensuring that the design is saved successfully.
-   OUTPUT 
-   <img width="590" height="723" alt="Screenshot 2026-11-29 161626" src="https://github.com/user-attachments/assets/f827ddac-a265-4e89-a6f8-0028fc7e3014" />
+
+    OUTPUT
+   
+ <img width="590" height="723" alt="Screenshot 2026-11-29 161626" src="https://github.com/user-attachments/assets/f827ddac-a265-4e89-a6f8-0028fc7e3014" />
 
 <img width="1077" height="765" alt="Screenshot 2026-11-29 162210" src="https://github.com/user-attachments/assets/6fe8d0a4-5bb7-4515-9dd8-e45a04c8347e" />
 
 
 RESULT 
+
 Thus, the given 2D sketches were successfully designed and drafted using Autodesk Fusion 
 360 modelling software by applying the basic sketching commands, dimensions and 
 geometrical constraints. 
